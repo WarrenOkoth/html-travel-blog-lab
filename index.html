@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adventures in Fire Island</title>
+  <style>
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.7;
+      color: #1f2d3a;
+      background: #faf7f0;
+      margin: 0;
+    }
+    section { max-width: 760px; margin: 0 auto; padding: 2rem 1.25rem; }
+    .hero { max-width: none; padding: 0; position: relative; }
+    .hero img { display: block; width: 100%; height: 420px; object-fit: cover; }
+    .hero h1 {
+      position: absolute; left: 0; right: 0; bottom: 0; margin: 0;
+      padding: 1.5rem; color: #fff; font-size: 2.6rem;
+      background: linear-gradient(transparent, rgba(0, 0, 0, .6));
+    }
+    h2, h3 { color: #1b4965; }
+    .gallery ul {
+      list-style: none; padding: 0; margin: 0;
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem;
+    }
+    .gallery img { width: 100%; height: 170px; object-fit: cover; border-radius: 4px; }
+    .gallery li { font-size: .95rem; }
+    a { color: #b5441b; font-weight: bold; }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <img src="images/hero.svg"
+         alt="Fire Island lighthouse standing above the beach at sunset"
+         width="1600" height="600">
+    <h1>Adventures in Fire Island</h1>
+  </header>
+
+  <main>
+    <!-- Blog Post Summary -->
+    <section class="summary">
+      <h2>My Trip at a Glance</h2>
+      <p>
+        I spent a weekend exploring Fire Island National Seashore, a thin barrier island
+        off the south shore of Long Island, New York. After a short ferry ride, I climbed
+        the Fire Island Lighthouse for a view over the Atlantic, walked the boardwalk
+        through the Sunken Forest, and watched the sun set from a quiet stretch of beach.
+      </p>
+      <p>
+        The highlights were the car-free villages, the sound of the waves, and spotting
+        deer along the trails. Fire Island is the perfect escape from the busy city.
+      </p>
+    </section>
+
+    <!-- Image Gallery -->
+    <section class="gallery">
+      <h2>Photo Gallery</h2>
+      <ul>
+        <li>
+          <img src="images/gallery-1.svg" alt="Fire Island Lighthouse with its black and white bands">
+        </li>
+        <li>
+          <img src="images/gallery-2.svg" alt="Wooden boardwalk winding through the Sunken Forest">
+        </li>
+        <li>
+          <img src="images/gallery-3.svg" alt="Sandy beach meeting the Atlantic Ocean">
+        </li>
+        <li>
+          <img src="images/gallery-4.svg" alt="Ferry crossing the bay at sunset">
+        </li>
+      </ul>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta">
+      <h3>Plan Your Adventure</h3>
+      <p>
+        Ready to see Fire Island for yourself? Pack a camera, catch the ferry, and
+        explore the seashore. Plan your National Park adventure today!
+      </p>
+      <p>
+        <a href="https://www.nps.gov/fiis/index.htm" target="_blank" rel="noopener">Visit the Fire Island National Seashore website</a>
+      </p>
+    </section>
+  </main>
+
+</body>
+</html>
